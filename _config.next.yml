@@ -18,8 +18,8 @@ avatar:
 # ==================== 菜单 ====================
 menu:
   home: / || fa fa-home
-  archives: /archives/ || fa fa-archive
   weekly: /weekly/ || fa fa-calendar-check
+  archives: /archives/ || fa fa-archive
 
 # ==================== 侧边栏 ====================
 sidebar:
