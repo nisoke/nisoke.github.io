@@ -6,9 +6,22 @@ layout: page
 <style>
 .post-body li.done { text-decoration: line-through; opacity: 0.5; }
 .post-body li input[type="checkbox"] { cursor: pointer; margin-right: 0.4em; transform: scale(1.15); }
+.planner-toolbar { margin: 0.8em 0 1.4em; }
+.planner-toolbar button, .planner-toolbar .planner-btn {
+  display: inline-block; padding: 0.35em 0.9em; margin-right: 0.6em;
+  border: 1px solid #ccc; border-radius: 4px; cursor: pointer;
+  font-size: 0.9em; background: #fff; color: #333; font-family: inherit;
+}
+.planner-toolbar button:hover, .planner-toolbar .planner-btn:hover { border-color: #888; }
 </style>
 
-> 每周计划与周结。点击计划行前的方框即可打勾，状态保存在本机浏览器（换设备或清缓存会重置）。
+> 每周计划与周结。点击计划行前的方框即可打勾，状态自动保存在本机浏览器。换设备或清缓存会重置，可用下方按钮**导出/导入**备份。
+
+<div class="planner-toolbar">
+  <button class="planner-btn" id="planner-export" type="button">导出状态</button>
+  <label class="planner-btn" for="planner-import">导入状态</label>
+  <input id="planner-import" type="file" accept=".json,application/json" hidden>
+</div>
 
 ## 2026 年 12 月
 
@@ -58,6 +71,7 @@ layout: page
   var boxes = document.querySelectorAll('.post-body input[type="checkbox"]');
   var state = {};
   try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { state = {}; }
+
   function keyOf(box) {
     var li = box.closest('li');
     var text = li ? li.textContent.replace(/\s+/g, ' ').trim() : '';
@@ -65,6 +79,15 @@ layout: page
     for (var i = 0; i < text.length; i++) { h = (h * 31 + text.charCodeAt(i)) | 0; }
     return 'c' + h;
   }
+  function paint() {
+    for (var j = 0; j < boxes.length; j++) {
+      var b = boxes[j];
+      var li = b.closest('li');
+      b.checked = !!state[keyOf(b)];
+      if (li) li.classList.toggle('done', b.checked);
+    }
+  }
+
   for (var j = 0; j < boxes.length; j++) {
     (function (box) {
       var k = keyOf(box);
@@ -78,6 +101,40 @@ layout: page
         if (li) li.classList.toggle('done', box.checked);
       });
     })(boxes[j]);
+  }
+
+  var exportBtn = document.getElementById('planner-export');
+  if (exportBtn) {
+    exportBtn.addEventListener('click', function () {
+      var blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'planner.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(a.href);
+    });
+  }
+
+  var importInput = document.getElementById('planner-import');
+  if (importInput) {
+    importInput.addEventListener('change', function () {
+      var f = importInput.files[0];
+      if (!f) return;
+      var r = new FileReader();
+      r.onload = function () {
+        try {
+          var data = JSON.parse(r.result);
+          for (var k in data) {
+            if (Object.prototype.hasOwnProperty.call(data, k)) { state[k] = !!data[k]; }
+          }
+          try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+          paint();
+        } catch (e) { alert('导入失败：不是有效的 JSON 文件'); }
+      };
+      r.readAsText(f);
+    });
   }
 })();
 </script>
