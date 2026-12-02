@@ -17,7 +17,7 @@ layout: page
 </style>
 
 > 每周计划与周结。
-> 点「**保存到本地文件**」把状态写进你选定的 JSON 文件（推荐放仓库里，如 `E:\Git\nisoke.github.io\planner.json`），点「**从本地文件读取**」恢复。**不会再下载缓存文件**。
+%> 点「**保存到本地文件**」把状态写进你选定的 JSON 文件（推荐放仓库里，如 `E:\Git\nisoke.github.io\planner.json`），点「**从本地文件读取**」恢复。**不会再下载缓存文件**。
 
 <div class="planner-toolbar">
   <button id="planner-save" type="button">保存到本地文件</button>
