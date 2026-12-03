@@ -19,9 +19,9 @@ Welcome to my blog. My name is Chang-xu Sun. I am currently a graduate student a
 
 {% home_posts %}
 
-## 计划周结
+## Tracker
 
-[→ 打开计划周结页（每周计划 · 打勾 · 总结）](/weekly/)
+(/weekly/)
 
 ## Archives
 

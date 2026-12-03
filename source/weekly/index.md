@@ -16,41 +16,31 @@ layout: page
 .planner-hint { font-size: 0.85em; color: #888; margin-left: 0.4em; }
 </style>
 
-> 每周计划与周结。
+> Tracker
 <!-- > 点「**保存到本地文件**」把状态写进你选定的 JSON 文件（推荐放仓库里，如 `E:\Git\nisoke.github.io\planner.json`），点「**从本地文件读取**」恢复。**不会再下载缓存文件**。-->
 
 <div class="planner-toolbar">
-  <button id="planner-save" type="button">保存到本地文件</button>
-  <button id="planner-load" type="button">从本地文件读取</button>
+  <button id="planner-save" type="button">Save local track</button>
+  <button id="planner-load" type="button">Import from local file</button>
   <span class="planner-hint" id="planner-hint"></span>
 </div>
 
 
 ---
 
-## 2026 年 12 月
+## Dec. 2026
 
-### 第 49 周（11/30 - 12/06）
+### Week 49（11/30 - 12/06）
 
-#### 12/01 周二
+#### 12/03 Thu
+1. [ ] 14:00-16:00 Read Chapter4
+2. [ ] 18:00-21:00 Do notes on Chapter 4
+3. [ ] 21:00-22:00 Get the thoughts straight
 
-1. [ ] 15:00-17:00 写DGnotes并大致写一篇周报
-2. [ ] 18:00 读论文 读完4章
+#### Weekly Summary
 
-#### 12/02 周三
+### Monthly Summary
 
-1. [ ] 13:30-15:00 阅读4，6章基本内容，掌握主要思想
-2. [ ] 15:00-18:00 能讲出来
-3. [ ] 19:00-21:00 学习非拟合文章，能讲出来
-
-#### 本周总结
-
-- 完成情况：
-
-### 本月大总结（12 月）
-
-- 本月完成：
-- 反思与调整：
 
 <script>
 (function () {
