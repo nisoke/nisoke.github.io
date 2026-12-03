@@ -21,7 +21,7 @@ Welcome to my blog. My name is Chang-xu Sun. I am currently a graduate student a
 
 ## Tracker
 
-(/weekly/)
+[Daily and Weekly Plan →](/weekly/)
 
 ## Archives
 
