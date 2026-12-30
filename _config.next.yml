@@ -19,6 +19,7 @@ avatar:
 menu:
   home: / || fa fa-home
   weekly: /weekly/ || fa fa-calendar-check
+  moments: /moments/ || fa fa-comment-dots
   archives: /archives/ || fa fa-archive
 
 # ==================== 侧边栏 ====================

@@ -30,20 +30,36 @@ layout: page
 
 ## Dec. 2026
 
-### Week 50（12/07 - 12/13）
+### Week 1（12/28 - 01/03）
 
-#### 12/08 Tue
-1. [ ] 14:00-16:00 LDG code
-2. [ ] 18:00-21:00 Merging algorithm
+#### 12/28 Mon
+1. [ ] 14:00-16:00 Posteriori Error Estimates: Outline and Extension
+2. [ ] 18:00-21:00 Thesis Proposal
 3. [ ] 21:00-22:00 Get the thoughts straight
-#### 12/09 Wed
+#### 12/29 Tues
+1. [ ] 14:00-16:00 
+2. [ ] 18:00-21:00 Mixed DG
+3. [ ] 21:00-22:00 Get the thoughts straight
+#### 12/30 Wed
 1. [ ] 14:00-16:00 Lifting Operator
 2. [ ] 18:00-21:00 Mixed DG
 3. [ ] 21:00-22:00 Get the thoughts straight
-#### 12/08 Thu
+#### 12/31 Thu
 1. [ ] 12:00-14:00 the condition number analysis
 2. [ ] 15:00-18:00 learn from the seminar
 3. [ ] 21:00-22:00 
+#### 01/01 Fri
+1. [ ] 12:00-14:00 the condition number analysis
+2. [ ] 15:00-18:00 learn from the seminar
+3. [ ] 21:00-22:00 
+#### 12/31 Sat
+1. [ ] 12:00-14:00 the condition number analysis
+2. [ ] 15:00-18:00 learn from the seminar
+3. [ ] 21:00-22:00
+#### 12/31 Sun
+1. [ ] 12:00-14:00 the condition number analysis
+2. [ ] 15:00-18:00 learn from the seminar
+3. [ ] 21:00-22:00  
 #### Weekly Summary
 
 ### Monthly Summary
